@@ -3,6 +3,10 @@ Proyecto de análisis y visualización de datos desarrollado con Tableau como pa
 
 # Análisis de tendencias de YouTube con Tableau
 
+### Dashboard interactivo
+
+[Explorar dashboard en Tableau Public](https://public.tableau.com/views/ProyectoSP13pendiente/Dashboard1?:language=es-ES&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
 Dashboard interactivo desarrollado para analizar el historial de videos en tendencia de YouTube, identificar categorías populares y explorar su distribución entre diferentes regiones geográficas.
 
 Proyecto realizado como parte de mi formación en Data Analytics en TripleTen.
